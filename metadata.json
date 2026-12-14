@@ -1,0 +1,6 @@
+{
+  "name": "ماشین حساب",
+  "description": "ماشین حساب حرفه‌ای و علمی با طراحی نئونی مشکی و بنفش، پشتیبانی از زبان فارسی، تاریخچه محاسبات، تم تیره و روشن و تنظیمات پیشرفته.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
