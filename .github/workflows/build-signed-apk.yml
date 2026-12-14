@@ -16,16 +16,19 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - name: Install Android SDK packages
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0"
 
       - name: Restore signing key
         env:
@@ -49,4 +52,3 @@ jobs:
           name: NAVORA-Calculator-release
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
-          
